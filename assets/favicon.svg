@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="14" fill="#0B0C12"/>
-  <path d="M32 12L52 52H40.5L36.6 42.2H27.4L23.5 52H12L32 12Z" fill="url(#g)"/>
-  <circle cx="32" cy="28.5" r="3.2" fill="#EDEFF6"/>
-  <circle cx="24.2" cy="44.5" r="2.4" fill="#EDEFF6"/>
-  <circle cx="39.8" cy="44.5" r="2.4" fill="#EDEFF6"/>
-  <path d="M32 31.7V38.2M32 38.2L26.6 43.1M32 38.2L37.4 43.1" stroke="#EDEFF6" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M45.2 24.2c-2.3-4.4-6.8-7.2-12.2-7.2C25 17 18.4 24 18.4 32.5S25 48 33 48c5.6 0 10.2-2.8 12.3-7.4v-6.2H33.2v5.4h6.8c-1.5 2.4-4.1 3.8-7 3.8-5.4 0-9.5-4.3-9.5-11.1 0-6.9 4.1-11.2 9.6-11.2 3.2 0 5.9 1.5 7.3 4.1l5.8-3.2z" fill="url(#g)"/>
+  <circle cx="47.2" cy="18.2" r="3.1" fill="#EDEFF6"/>
+  <circle cx="47.2" cy="18.2" r="5.8" stroke="#3EE0C4" stroke-width="1.3" opacity="0.75"/>
   <defs>
     <linearGradient id="g" x1="16" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
       <stop stop-color="#8B7CFF"/>
