@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Glimwerk baut fertige Website-Entwürfe und Apps für lokale Betriebe und automatisiert danach Termine, Anrufe, Rechnungen und Routineaufgaben. Vor Ort in Hessen.">
-  <title>Glimwerk – Websites, Apps und Automatisierung für lokale Betriebe</title>
+  <meta name="description" content="Glimwerk baut fertige Website-Entwürfe, Apps und Automatisierung für Unternehmen, Selbstständige und den Mittelstand – digital und unabhängig vom Standort.">
+  <title>Glimwerk – Websites, Apps und Automatisierung für Unternehmen</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,9 +18,9 @@
   <div class="site">
     <header class="header">
       <div class="header-inner">
-        <a class="logo" href="index.html">
-          <img src="assets/favicon.svg" alt="">
-          GLIMWERK
+        <a class="logo" href="index.html" aria-label="Glimwerk – Startseite">
+          <img src="assets/logo.svg" width="36" height="36" alt="">
+          <span class="logo-word">GLIMWERK</span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü öffnen">
           <span></span>
@@ -38,21 +38,72 @@
 
     <main id="inhalt">
       <section class="hero">
-        <div class="wrap">
-          <p class="eyebrow">Für Handwerk, Gastronomie und lokale Betriebe</p>
-          <h1>Die neue Website sehen Sie, <span class="gradient-text">bevor</span> Sie uns beauftragen.</h1>
-          <p class="lead">Glimwerk analysiert Ihren Auftritt, baut einen fertigen Entwurf und ergänzt ihn um Apps und Automatisierung: Kundenkarten, Bestellungen, Termine, Anrufe, E-Mails und Routineaufgaben.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#beispiele">Beispielentwürfe ansehen</a>
-            <a class="btn btn-ghost" href="#kontakt">Unverbindlich sprechen</a>
+        <canvas class="hero-mesh" aria-hidden="true"></canvas>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Websites, Apps und Automatisierung</p>
+            <h1>Ihre neue Website sehen Sie, <span class="gradient-text">bevor</span> Sie uns beauftragen.</h1>
+            <p class="lead">Glimwerk analysiert Ihren Auftritt, baut einen fertigen Entwurf und ergänzt ihn um Apps und Automatisierung: Kundenkarten, Bestellungen, Termine, Anrufe, E-Mails und Routineaufgaben. Für Unternehmen, Selbstständige und den Mittelstand – Abstimmung digital, unabhängig vom Standort.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#beispiele">Beispielentwürfe ansehen</a>
+              <a class="btn btn-ghost" href="#kontakt">Unverbindlich sprechen</a>
+            </div>
           </div>
-          <p class="hero-note">Derzeit vor Ort in Eschenburg und Umgebung, sonst von Hofheim am Taunus aus in der Rhein-Main-Region.</p>
+          <div class="hero-stage" aria-hidden="true">
+            <div class="device-browser">
+              <div class="browser-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <div class="browser-url">ihre-website.de</div>
+              </div>
+              <div class="browser-screen">
+                <div class="mock-nav">
+                  <span class="mock-brand"></span>
+                  <span class="mock-link"></span>
+                  <span class="mock-link"></span>
+                  <span class="mock-link"></span>
+                </div>
+                <div class="mock-hero">
+                  <div class="mock-line long"></div>
+                  <div class="mock-line mid"></div>
+                  <span class="mock-cta"></span>
+                </div>
+                <div class="mock-cards">
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
+            <div class="device-phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="app-screen app-a">
+                  <div class="app-top">Kundenkarte</div>
+                  <div class="app-pass">
+                    <span class="app-pass-shine"></span>
+                    <span class="app-pass-name"></span>
+                    <span class="app-pass-stamps"></span>
+                  </div>
+                  <div class="app-row"></div>
+                  <div class="app-row short"></div>
+                  <div class="app-row"></div>
+                </div>
+                <div class="app-screen app-b">
+                  <div class="app-top">Termine</div>
+                  <div class="app-slot"><span></span><span></span></div>
+                  <div class="app-slot"><span></span><span></span></div>
+                  <div class="app-slot"><span></span><span></span></div>
+                  <div class="app-book"></div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
       <section id="leistungen">
         <div class="wrap">
-          <div class="section-head">
+          <div class="section-head reveal">
             <p class="kicker">Leistungen</p>
             <h2>Vom ersten Entwurf bis zur App.</h2>
             <p>Alles aufeinander aufgebaut. Sie können mit der Website starten und später eine App oder Automatisierung ergänzen – oder gleich den kompletten Ablauf abgeben.</p>
@@ -69,8 +120,8 @@
             <article class="service reveal">
               <div class="service-index">02</div>
               <div>
-                <h3>Google-Profil und lokale Sichtbarkeit</h3>
-                <p>Wir richten oder überarbeiten Ihr Google-Unternehmensprofil, halten Stammdaten sauber und sorgen dafür, dass Kundinnen und Kunden Sie in der Nähe auch wirklich finden.</p>
+                <h3>Google-Profil und Sichtbarkeit</h3>
+                <p>Wir richten oder überarbeiten Ihr Google-Unternehmensprofil, halten Stammdaten sauber und sorgen dafür, dass Kundinnen und Kunden Sie auch wirklich finden.</p>
                 <span class="tier-label">Sichtbarkeit</span>
               </div>
             </article>
@@ -78,7 +129,7 @@
               <div class="service-index">03</div>
               <div>
                 <h3>Online-Buchung und Terminvergabe</h3>
-                <p>Ein Buchungskalender auf der Website, der zu Ihren Zeiten passt – für Tische, Beratungstermine oder Werkstattplätze, ohne dass das Telefon klingeln muss.</p>
+                <p>Ein Buchungskalender auf der Website, der zu Ihren Zeiten passt – für Beratung, Buchungen oder interne Abstimmung, ohne dass jede Anfrage einzeln beantwortet werden muss.</p>
                 <span class="tier-label">Sichtbarkeit</span>
               </div>
             </article>
@@ -86,7 +137,7 @@
               <div class="service-index">04</div>
               <div>
                 <h3>Apps für Firmen</h3>
-                <p>Wir bauen Apps für Ihren Betrieb: Kundenkarten- und Bonus-Apps, Bestell- und Termin-Apps sowie interne Mitarbeiter-Apps – als Web-App und für Android und iOS.</p>
+                <p>Wir bauen Apps für Ihr Unternehmen: Kundenkarten- und Bonus-Apps, Bestell- und Termin-Apps sowie interne Mitarbeiter-Apps – als Web-App und für Android und iOS.</p>
                 <span class="tier-label">Apps</span>
               </div>
             </article>
@@ -94,7 +145,7 @@
               <div class="service-index">05</div>
               <div>
                 <h3>KI-Telefon- und Chat-Assistenten</h3>
-                <p>Ein Assistent nimmt häufige Anfragen entgegen, beantwortet Öffnungszeiten und Leistungen und übergibt alles Wichtige an Sie – auch außerhalb der Geschäftszeiten.</p>
+                <p>Ein Assistent nimmt häufige Anfragen entgegen, beantwortet typische Fragen zu Leistungen und übergibt alles Wichtige an Sie – auch außerhalb der Geschäftszeiten.</p>
                 <span class="tier-label">Automatisierung</span>
               </div>
             </article>
@@ -102,7 +153,7 @@
               <div class="service-index">06</div>
               <div>
                 <h3>Automatisierung im Alltag</h3>
-                <p>Wiederkehrende Abläufe laufen von allein: E-Mails, Rechnungsvorlagen, Bitten um eine Bewertung nach dem Besuch, vorbereitete Beiträge für Social Media.</p>
+                <p>Wiederkehrende Abläufe laufen von allein: E-Mails, Rechnungsvorlagen, Bitten um eine Bewertung nach dem Abschluss, vorbereitete Beiträge für Social Media.</p>
                 <span class="tier-label">Automatisierung</span>
               </div>
             </article>
@@ -120,7 +171,7 @@
 
       <section id="ablauf">
         <div class="wrap">
-          <div class="section-head">
+          <div class="section-head reveal">
             <p class="kicker">So funktioniert’s</p>
             <h2>Zuerst der Entwurf, dann der Livegang.</h2>
             <p>Kein monatelanges Briefing. Sie sehen früh, wie Ihre Seite aussehen kann – und entscheiden erst dann, ob eine App oder Automatisierung dazukommt.</p>
@@ -152,12 +203,12 @@
 
       <section id="beispiele">
         <div class="wrap">
-          <div class="section-head">
-            <p class="kicker">Referenzen / Beispiele</p>
-            <h2>Beispielentwürfe aus der Region Eschenburg.</h2>
+          <div class="section-head reveal">
+            <p class="kicker">Beispielentwürfe</p>
+            <h2>So kann ein fertiger Entwurf aussehen.</h2>
             <p>Diese Seiten sind unverbindliche Entwürfe zur Veranschaulichung. Sie sind nicht live für den jeweiligen Betrieb und entstanden ohne Auftrag.</p>
           </div>
-          <p class="examples-note"><strong>Keine Kundenreferenzen.</strong> Die fünf folgenden Links sind ausdrücklich <strong>Beispielentwürfe</strong> – keine bestehenden Kundenprojekte und keine veröffentlichten Auftritte der genannten Betriebe.</p>
+          <p class="examples-note reveal"><strong>Keine Kundenreferenzen.</strong> Die fünf folgenden Links sind ausdrücklich <strong>Beispielentwürfe</strong> – keine bestehenden Kundenprojekte und keine veröffentlichten Auftritte der genannten Betriebe.</p>
           <div class="cards">
             <a class="card reveal" href="https://eschenburg-demos.onrender.com/werner-weil/" target="_blank" rel="noopener noreferrer">
               <div>
@@ -205,10 +256,10 @@
 
       <section id="pakete">
         <div class="wrap">
-          <div class="section-head">
+          <div class="section-head reveal">
             <p class="kicker">Pakete</p>
             <h2>Klar gestaffelt, mit festen Einstiegspreisen.</h2>
-            <p>Die Website-Pakete sind so kalkuliert, dass ein Betrieb in der Region sofort Ja sagen kann. Apps und Automatisierung rechnen wir nach Aufwand.</p>
+            <p>Die Website-Pakete sind so kalkuliert, dass Sie zügig entscheiden können. Apps und Automatisierung rechnen wir nach Aufwand.</p>
           </div>
           <div class="plans">
             <article class="plan reveal">
@@ -234,9 +285,9 @@
               <p class="price-note">Mehrere Seiten plus Google-Profil</p>
               <ul>
                 <li>Alles aus dem Paket Start</li>
-                <li>Mehrere Unterseiten, zum Beispiel Leistungen oder Speisekarte</li>
+                <li>Mehrere Unterseiten, zum Beispiel Leistungen oder Angebot</li>
                 <li>Google-Unternehmensprofil einrichten oder überarbeiten</li>
-                <li>Stammdaten und lokale Sichtbarkeit</li>
+                <li>Stammdaten und bessere Auffindbarkeit</li>
               </ul>
               <a class="btn btn-primary" href="#kontakt">Anfragen</a>
             </article>
@@ -258,7 +309,7 @@
             </article>
           </div>
 
-          <div class="addons">
+          <div class="addons reveal">
             <h3>Ergänzungen</h3>
             <p>Diese Bausteine können Sie zum Paket Start oder Business dazu buchen, wenn Sie noch nicht das komplette Paket Automatisierung &amp; Apps brauchen.</p>
             <ul class="addon-list">
@@ -283,40 +334,40 @@
 
       <section id="faq">
         <div class="wrap">
-          <div class="section-head">
+          <div class="section-head reveal">
             <p class="kicker">FAQ</p>
             <h2>Häufige Fragen.</h2>
           </div>
           <div class="faq">
-            <details>
+            <details class="reveal">
               <summary>Sind die gezeigten Betriebe Ihre Kunden?</summary>
-              <p>Nein. Die fünf Seiten rund um Eschenburg sind Beispielentwürfe, erstellt ohne Auftrag und ohne Veröffentlichung im Namen der Betriebe. Sie dienen nur zur Veranschaulichung, wie ein fertiger Entwurf aussehen kann. App-Beispiele von Kunden gibt es auf dieser Seite bewusst noch nicht.</p>
+              <p>Nein. Die fünf Seiten sind Beispielentwürfe, erstellt ohne Auftrag und ohne Veröffentlichung im Namen der Betriebe. Sie dienen nur zur Veranschaulichung, wie ein fertiger Entwurf aussehen kann. App-Beispiele von Kunden gibt es auf dieser Seite bewusst noch nicht.</p>
             </details>
-            <details>
+            <details class="reveal">
               <summary>Geht etwas online, bevor ich zustimme?</summary>
               <p>Nein. Der Entwurf ist zuerst nur eine Vorschau. Der Livegang erfolgt erst nach Ihrer ausdrücklichen Freigabe. Texte, Bilder, Preise und rechtliche Angaben stimmen wir vorher mit Ihnen ab.</p>
             </details>
-            <details>
+            <details class="reveal">
               <summary>Was muss ich selbst mitbringen?</summary>
-              <p>Was Sie schon haben: Logo, Fotos, Speisekarte oder Leistungskatalog, Öffnungszeiten und die gewünschte Telefonnummer. Fehlt etwas, markieren wir es als Platzhalter und füllen es gemeinsam. Für eine App klären wir außerdem, wer sie nutzen soll und welche Funktionen wirklich nötig sind.</p>
+              <p>Was Sie schon haben: Logo, Fotos, Leistungs- oder Angebotskatalog, Öffnungszeiten und die gewünschte Telefonnummer. Fehlt etwas, markieren wir es als Platzhalter und füllen es gemeinsam. Für eine App klären wir außerdem, wer sie nutzen soll und welche Funktionen wirklich nötig sind.</p>
             </details>
-            <details>
-              <summary>Arbeiten Sie nur in Eschenburg?</summary>
-              <p>Derzeit ist Dennis Weinreiter vor Ort in Eschenburg im Lahn-Dill-Kreis und kann Betriebe in der Umgebung persönlich besuchen. Danach ist der Sitz in Hofheim am Taunus, mit der Rhein-Main-Region als Einzugsgebiet. Entwürfe und Abstimmungen funktionieren auch digital oder per Video.</p>
+            <details class="reveal">
+              <summary>Arbeiten Sie nur vor Ort?</summary>
+              <p>Nein. Entwürfe, Apps und Automatisierung entstehen digital, die Abstimmung läuft per Video oder schriftlich. Ein persönliches Treffen ist möglich, wenn es für Sie sinnvoll ist – unabhängig vom Standort.</p>
             </details>
-            <details>
+            <details class="reveal">
               <summary>Kann ich nur die Website nehmen – ohne App oder Automatisierung?</summary>
               <p>Ja. Das Paket Start ist bewusst der Einstieg. Business, Apps und Automatisierung können später ergänzt werden, wenn der Auftritt steht.</p>
             </details>
-            <details>
+            <details class="reveal">
               <summary>Welche Apps bauen Sie?</summary>
-              <p>Drei typische Arten: Kundenkarten- und Bonus-Apps für Stammgäste, Bestell- und Termin-Apps für den Alltag an der Theke oder in der Werkstatt, und interne Mitarbeiter-Apps zum Beispiel für Dienstpläne oder Aufträge. Die Apps laufen im Browser sowie auf Android und iOS.</p>
+              <p>Drei typische Arten: Kundenkarten- und Bonus-Apps für Stammkunden, Bestell- und Termin-Apps für den Alltag, und interne Mitarbeiter-Apps zum Beispiel für Dienstpläne oder Aufträge. Die Apps laufen im Browser sowie auf Android und iOS.</p>
             </details>
-            <details>
+            <details class="reveal">
               <summary>Wem gehört die Domain?</summary>
-              <p>Ihnen. Die Domain wird auf den Namen Ihres Betriebs registriert. Glimwerk bleibt nur der technische Ansprechpartner. Wenn Sie den Vertrag beenden, erhalten Sie den Auth-Code und nehmen die Adresse zu einem Anbieter Ihrer Wahl mit – ohne extra Gebühr von uns.</p>
+              <p>Ihnen. Die Domain wird auf den Namen Ihres Unternehmens registriert. Glimwerk bleibt nur der technische Ansprechpartner. Wenn Sie den Vertrag beenden, erhalten Sie den Auth-Code und nehmen die Adresse zu einem Anbieter Ihrer Wahl mit – ohne extra Gebühr von uns.</p>
             </details>
-            <details>
+            <details class="reveal">
               <summary>Was kostet das?</summary>
               <p>Das Paket Start (Onepager) kostet 690 € einmalig plus 29 € im Monat für Hosting und Pflege. Business mit mehreren Seiten und Google-Profil kostet 1.490 € einmalig plus 39 € im Monat. Automatisierung und Apps rechnen wir auf Anfrage. Als Ergänzung: Google-Profil 149 €, Online-Terminbuchung ab 190 € zuzüglich Toolgebühr, KI-Chatbot oder KI-Telefonassistent auf Anfrage. Alle genannten Beträge sind Endpreise. <span class="placeholder">[gem. § 19 UStG / zzgl. MwSt. – bitte wählen]</span></p>
             </details>
@@ -326,32 +377,32 @@
 
       <section id="kontakt">
         <div class="wrap">
-          <div class="section-head">
+          <div class="section-head reveal">
             <p class="kicker">Kontakt</p>
-            <h2>Lassen Sie uns über Ihren Betrieb sprechen.</h2>
+            <h2>Lassen Sie uns über Ihr Vorhaben sprechen.</h2>
             <p>Schreiben Sie kurz, worum es geht. Das Formular ist vorerst ein Platzhalter und sendet noch keine Nachrichten.</p>
           </div>
           <div class="contact-grid">
-            <div>
+            <div class="reveal">
               <p>Glimwerk<br>Dennis Weinreiter</p>
               <dl class="contact-meta">
                 <dt>Telefon</dt>
                 <dd><span class="placeholder">[Telefon]</span></dd>
                 <dt>E-Mail</dt>
                 <dd><span class="placeholder">[E-Mail]</span></dd>
-                <dt>Vor Ort</dt>
-                <dd>Derzeit Eschenburg (Lahn-Dill-Kreis), sonst Hofheim am Taunus</dd>
+                <dt>Abstimmung</dt>
+                <dd>Digital und per Video, bei Bedarf auch persönlich</dd>
               </dl>
             </div>
-            <form class="form" id="kontaktformular" action="#" method="post">
+            <form class="form reveal" id="kontaktformular" action="#" method="post">
               <div class="form-row two">
                 <div class="form-row">
                   <label for="name">Name</label>
                   <input id="name" name="name" type="text" autocomplete="name" required>
                 </div>
                 <div class="form-row">
-                  <label for="betrieb">Betrieb</label>
-                  <input id="betrieb" name="betrieb" type="text" autocomplete="organization">
+                  <label for="unternehmen">Unternehmen</label>
+                  <input id="unternehmen" name="unternehmen" type="text" autocomplete="organization">
                 </div>
               </div>
               <div class="form-row two">

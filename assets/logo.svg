@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Glimwerk">
+
+  <defs>
+    <linearGradient id="ga" x1="10" y1="8" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B7CFF"/>
+      <stop offset="1" stop-color="#3EE0C4"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="47" cy="18" r="16" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3EE0C4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3EE0C4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softA" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="64" height="64" rx="16" fill="#0B0C12"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.8" stroke="url(#ga)" stroke-opacity="0.28" stroke-width="1.2"/>
+  <circle cx="46.5" cy="18.5" r="14" fill="url(#glowA)"/>
+  <!-- Precision hoop, open at 2 o'clock -->
+  <path d="M45.15 17.55
+           A17.2 17.2 0 1 0 48.55 22.35"
+        stroke="url(#ga)" stroke-width="6.4" stroke-linecap="round"/>
+  <!-- Inner hairline hoop for craft/depth -->
+  <path d="M43.7 19.4
+           A13.4 13.4 0 1 0 46.35 23.15"
+        stroke="#F4F6FB" stroke-opacity="0.18" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Sharp 4-point spark sitting in the opening -->
+  <path filter="url(#softA)" fill="#F4F6FB" d="M46.6 8.2
+       L49.15 16.15 L57.6 18.5 L49.15 20.85 L46.6 28.8
+       L44.05 20.85 L35.6 18.5 L44.05 16.15 Z"/>
+  <path fill="#3EE0C4" fill-opacity="0.9" d="M46.6 13.4
+       L47.85 16.7 L51.4 17.9 L47.85 19.1 L46.6 22.4
+       L45.35 19.1 L41.8 17.9 L45.35 16.7 Z"/>
+</svg>
